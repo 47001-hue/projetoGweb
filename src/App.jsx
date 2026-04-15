@@ -11,6 +11,10 @@ import puma from './assets/logos/PUMA-Logo.png'
 
 import gustavo from './assets/gustavow.jpg'
 
+import airmax from "./assets/tenis/airmax1.jpg"
+import running from "./assets/tenis/running.jpg"
+import jordan from "./assets/tenis/jd4.webp"
+
 import './App.css'
 
 export default function App() {
@@ -18,41 +22,48 @@ export default function App() {
   return (
     <>
     <main>
-      <section>
-        <div>
-          <div>
+      <header className='header'>
+        <div className='header-container'>
+          <div className='usuario'>
             <img src={gustavo} alt="foto do usuario" />
-            <div>
+            <div className='usuario-inf'>
               <p>Welcome</p>
-              <p>Gustavo Web</p>
+              <p style={{fontWeight: 600, fontSize: "1.2em"}}>Gustavo Web</p>
             </div>
-            </div>
-          <img src={sino} alt="sino de notificação" />
+          </div>
+          <img src={sino} alt="sino de notificação" className='notificacao'/>
         </div>
+      </header>
+
+      <section className='destaques'>
+        <img src={airmax} alt="tenis para basquete" />
+        <img src={running} alt="tenis casual" />
       </section>
 
-      <section>
-        <img src="" alt="tenis para basquete" />
-        <img src="" alt="tenis casual" />
+      <section className='marcas'>
+        <div className='marca-item'><img src={nike} alt="logo nike" /></div>
+        <div className='marca-item'><img src={adidas} alt="logo adidas" /></div>
+        <div className='marca-item'><img src={puma} alt="logo puma" /></div>
+        <div className='marca-item'><img src={newBalance} alt="logo new balance" /></div>
       </section>
 
-      <section>
-        <img src={nike} alt="logo nike" />
-        <img src={adidas} alt="logo adidas" />
-        <img src={puma} alt="logo puma" />
-        <img src={newBalance} alt="logo new balance" />
-      </section>
-
-      <section>
-        <div>
+      <section className='principal'>
+        <div className='tenis'>
           <h2>Air Jordan 4</h2>
           <p>Men's Shoes</p>
           <p>$170</p>
-          <img src="" alt="tenis air jordan 4" />
+          <img src={jordan} alt="tenis air jordan 4" />
+        </div>
+
+        <div className='tenis'>
+          <h2>Air Jordan 4</h2>
+          <p>Men's Shoes</p>
+          <p>$170</p>
+          <img src={jordan} alt="tenis air jordan 4" />
         </div>
       </section>
 
-      <nav>
+      <nav className='navegacao'>
         <img src={home} alt="tela inicial" />
         <img src={lupa} alt="pesquisa" />
         <img src={carrinho} alt="carrinho" />

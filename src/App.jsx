@@ -13,7 +13,8 @@ import gustavo from './assets/gustavow.jpg'
 
 import airmax from "./assets/tenis/airmax1.jpg"
 import running from "./assets/tenis/running.jpg"
-import jordan from "./assets/tenis/jd4.webp"
+import jordan11 from "./assets/tenis/jd11.webp"
+import jordan1 from "./assets/tenis/jd1.webp"
 
 import './App.css'
 
@@ -52,14 +53,14 @@ export default function App() {
           <h2>Air Jordan 4</h2>
           <p>Men's Shoes</p>
           <p>$170</p>
-          <img src={jordan} alt="tenis air jordan 4" />
+          <img src={jordan11} alt="tenis air jordan 4" />
         </div>
 
         <div className='tenis'>
-          <h2>Air Jordan 4</h2>
+          <h2>Air Jordan 1</h2>
           <p>Men's Shoes</p>
           <p>$170</p>
-          <img src={jordan} alt="tenis air jordan 4" />
+          <img src={jordan1} alt="tenis air jordan 4" />
         </div>
       </section>
 
@@ -69,6 +70,7 @@ export default function App() {
         <img src={carrinho} alt="carrinho" />
         <img src={favoritos} alt="favoritos" />
       </nav>
+      <div style={{height: "80px"}}></div>
     </main>
     </>
   )
